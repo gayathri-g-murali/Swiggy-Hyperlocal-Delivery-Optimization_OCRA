@@ -35,11 +35,3 @@ By deploying the **Order Batching Optimization Algorithm**, the delivery logisti
 
 ---
 
-## 📈 System Architecture & Workflow
-
-Below is the conceptual framework showing how the spatial data flows from dataset ingestion to the final optimized dispatch report:
-
-http://googleusercontent.com/image_generation_content/0
-
----
-
